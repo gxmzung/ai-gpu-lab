@@ -1,0 +1,16 @@
+size,dtype,theoretical_mib,allocated_mib,peak_mib,reserved_mib
+256,torch.float32,0.75,8.875,8.875,22.0
+256,torch.float16,0.375,0.375,0.375,22.0
+256,torch.bfloat16,0.375,0.375,0.375,22.0
+512,torch.float32,3.0,3.0,3.0,24.0
+512,torch.float16,1.5,1.5,1.5,22.0
+512,torch.bfloat16,1.5,1.5,1.5,22.0
+1024,torch.float32,12.0,12.0,12.0,40.0
+1024,torch.float16,6.0,6.0,6.0,20.0
+1024,torch.bfloat16,6.0,6.0,6.0,20.0
+2048,torch.float32,48.0,48.0,48.0,68.0
+2048,torch.float16,24.0,24.0,24.0,40.0
+2048,torch.bfloat16,24.0,24.0,24.0,40.0
+4096,torch.float32,192.0,192.0,192.0,212.0
+4096,torch.float16,96.0,96.0,96.0,116.0
+4096,torch.bfloat16,96.0,96.0,96.0,116.0
